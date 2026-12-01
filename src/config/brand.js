@@ -23,7 +23,7 @@ export const brand = {
   isPlaceholderBrand: false,
 
   /** Canonical origin. Used for canonical tags, Open Graph and the sitemap. */
-  siteUrl: 'https://dhruvverm.github.io/Trial-web',
+  siteUrl: 'https://saralstudysolutions.com',
 
   /** Mirrors src/styles/tokens.css — keep the two in step. */
   colors: {

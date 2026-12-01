@@ -1,1 +1,0 @@
-import{f as r}from"./vendor-Doo69R1y.js";import{L as t}from"./LegalPage-DuqQg4Hj.js";import"./router-CMnA_vWn.js";import"./index-vVapzRGF.js";import"./motion-DVjeWtDs.js";import"./PageHero-XXknoUFq.js";import"./Breadcrumbs-BN2gRMtd.js";function n(){return r.jsx(t,{slug:"terms-and-conditions"})}export{n as default};

@@ -3,7 +3,7 @@
 A multi-page study abroad and student visa consultancy website, built
 with React, Vite and React Router.
 
-Live at **https://dhruvverm.github.io/Trial-web/** — every push to `main`
+Live at **https://saralstudysolutions.com** — every push to `main`
 rebuilds and redeploys it through `.github/workflows/deploy.yml`.
 
 > **Contact details are still placeholders.** Everything in

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dhruvverm.github.io/Trial-web/sitemap.xml
+Sitemap: https://saralstudysolutions.com/sitemap.xml

@@ -47,7 +47,8 @@ if (!existsSync(sitemap)) {
 const locs = [...readFileSync(sitemap, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
 
 /* Sitemap URLs carry whatever sub-path the site is published under
-   (/Trial-web on GitHub Pages). dist is the root of that sub-path, so
+   (none at a domain root, /<repo> on a github.io URL). dist is the root
+   of whatever that sub-path is, so
    the prefix comes back off before anything is written. */
 const { brand } = await import(pathToFileURL(resolve(root, 'src/config/brand.js')).href)
 const prefix = new URL(brand.siteUrl).pathname.replace(/^\/+|\/+$/g, '')

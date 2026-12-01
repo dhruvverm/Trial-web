@@ -12,7 +12,7 @@ import './styles/responsive.css'
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     {/* `basename` comes from the Vite base, so the app works both at a
-        domain root and under a sub-path such as GitHub Pages' /Trial-web/.
+        domain root and under a sub-path such as a project's github.io path.
         Future flags opt in to the React Router v7 behaviours now, so the
         upgrade is a version bump rather than a behavioural change. */}
     <BrowserRouter
