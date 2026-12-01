@@ -25,7 +25,7 @@ export const blogCategories = [
   'Life Abroad',
 ]
 
-const EDITORIAL = { name: 'Meridian Editorial Team', role: 'Counselling team', isPlaceholder: true }
+const EDITORIAL = { name: 'Saral Study Solution Editorial Team', role: 'Counselling team', isPlaceholder: true }
 
 export const blogPosts = [
   {

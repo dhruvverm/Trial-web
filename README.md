@@ -1,11 +1,16 @@
-# Meridian Education Advisory
+# Saral Study Solution LLP
 
 A multi-page study abroad and student visa consultancy website, built
 with React, Vite and React Router.
 
-> **The brand is a placeholder.** "Meridian Education Advisory" and every
-> contact detail in `src/config/brand.js` are scaffolding. See
-> [DEPLOYMENT.md](DEPLOYMENT.md) for the pre-launch checklist.
+Live at **https://dhruvverm.github.io/Trial-web/** — every push to `main`
+rebuilds and redeploys it through `.github/workflows/deploy.yml`.
+
+> **Contact details are still placeholders.** Everything in
+> `src/config/brand.js` marked `isPlaceholder: true` — phone, WhatsApp,
+> email, office address and hours — is scaffolding, and the UI hides each
+> channel until it is filled in. See [DEPLOYMENT.md](DEPLOYMENT.md) for the
+> rest of the pre-launch checklist.
 
 ## Getting started
 
@@ -17,7 +22,7 @@ npm run dev
 | Script | What it does |
 | --- | --- |
 | `npm run dev` | Vite dev server with hot reload |
-| `npm run build` | Production build, then generates `dist/sitemap.xml` |
+| `npm run build` | Production build, then generates `dist/sitemap.xml` and the static-host SPA fallback |
 | `npm run preview` | Serve the production build locally |
 | `npm run sitemap` | Regenerate the sitemap without rebuilding |
 

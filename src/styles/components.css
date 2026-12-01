@@ -11,20 +11,36 @@
   color: var(--navy);
 }
 .logo--light { color: var(--ivory); }
-.logo__mark { width: 30px; height: 30px; flex: none; opacity: 0.9; }
+.logo__mark {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #0D0805;
+  box-shadow: 0 1px 2px rgba(16, 36, 58, 0.18);
+}
+.logo--light .logo__mark { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); }
 .logo__text { display: flex; flex-direction: column; line-height: 1.1; }
 .logo__name {
   font-family: var(--font-serif);
-  font-size: 1.22rem;
+  font-size: 1.06rem;
   font-weight: 600;
   letter-spacing: -0.015em;
+  white-space: nowrap;
 }
 .logo__sub {
-  font-size: 0.62rem;
-  letter-spacing: 0.17em;
+  font-size: 0.56rem;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-faint);
-  margin-top: 2px;
+  margin-top: 3px;
+  white-space: nowrap;
+}
+/* The strapline is the first thing to go when the bar gets tight. */
+@media (max-width: 400px) {
+  .logo__sub { display: none; }
+  .logo__mark { width: 36px; height: 36px; }
 }
 .logo--light .logo__sub { color: rgba(247, 245, 239, 0.56); }
 
@@ -45,7 +61,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-5);
+  gap: var(--space-4);
   min-height: var(--header-h);
 }
 .header__nav { display: none; }
@@ -63,7 +79,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 9px 11px;
+  padding: 9px 10px;
   border: 0;
   background: none;
   font-size: 0.875rem;
@@ -80,7 +96,7 @@
 .header__trigger svg { transition: transform var(--t-base) var(--ease); }
 .header__trigger.is-open svg { transform: rotate(180deg); }
 .header__actions { display: flex; align-items: center; gap: var(--space-3); }
-.header__cta { display: none; padding: 11px 19px; }
+.header__cta { display: none; padding: 11px 19px; white-space: nowrap; }
 .header__burger {
   display: inline-flex;
   align-items: center;
@@ -94,7 +110,12 @@
   color: var(--navy);
 }
 
-@media (min-width: 1060px) {
+/* Between the nav appearing and the container reaching full width the
+   bar is at its tightest, so the strapline stands down. */
+@media (min-width: 1200px) and (max-width: 1299px) {
+  .logo__sub { display: none; }
+}
+@media (min-width: 1200px) {
   .header__nav { display: block; }
   .header__cta { display: inline-flex; }
   .header__burger { display: none; }

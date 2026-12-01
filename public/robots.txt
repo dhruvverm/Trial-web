@@ -1,5 +1,4 @@
-# Replace example.com with the production domain before launch.
 User-agent: *
 Allow: /
 
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://dhruvverm.github.io/Trial-web/sitemap.xml

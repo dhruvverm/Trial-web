@@ -13,15 +13,17 @@
  */
 
 export const brand = {
-  name: 'Meridian Education Advisory',
-  shortName: 'Meridian',
-  legalName: 'Meridian Education Advisory',
-  tagline: 'Independent counselling for students applying to universities abroad.',
+  name: 'Saral Study Solution LLP',
+  shortName: 'Saral Study Solution',
+  legalName: 'Saral Study Solution LLP',
+  /** Strapline under the wordmark — matches the logo artwork. */
+  logoSub: 'Study Abroad & Visa Services',
+  tagline: 'Study abroad counselling and student visa services for students applying to universities overseas.',
   foundedYear: null, // e.g. 2014 — shown in the footer and About page once set
-  isPlaceholderBrand: true,
+  isPlaceholderBrand: false,
 
   /** Canonical origin. Used for canonical tags, Open Graph and the sitemap. */
-  siteUrl: 'https://www.example.com',
+  siteUrl: 'https://dhruvverm.github.io/Trial-web',
 
   /** Mirrors src/styles/tokens.css — keep the two in step. */
   colors: {

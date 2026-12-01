@@ -1,0 +1,1 @@
+import{f as r}from"./vendor-Doo69R1y.js";import{L as o}from"./LegalPage-DuqQg4Hj.js";import"./router-CMnA_vWn.js";import"./index-vVapzRGF.js";import"./motion-DVjeWtDs.js";import"./PageHero-XXknoUFq.js";import"./Breadcrumbs-BN2gRMtd.js";function c(){return r.jsx(o,{slug:"privacy-policy"})}export{c as default};

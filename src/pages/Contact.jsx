@@ -101,12 +101,10 @@ export default function Contact() {
                 )}
               </ul>
             ) : (
-              <Notice tone="policy" title="Contact details are not yet configured.">
-                We have not invented a phone number, an email address or an office. Real details go
-                into <code>src/config/brand.js</code> — set each channel&rsquo;s{' '}
-                <code>isPlaceholder</code> to <code>false</code> and the links, the WhatsApp button
-                and the structured data all switch on together. The enquiry form beside this works
-                regardless once a backend is connected.
+              <Notice tone="policy" title="Our direct contact details are being finalised.">
+                Rather than publish a number nobody answers, we have left this blank until the line
+                is live. Send the form beside this and a counsellor will come back to you with a
+                time to talk.
               </Notice>
             )}
 

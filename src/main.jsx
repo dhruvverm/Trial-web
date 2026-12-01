@@ -11,9 +11,14 @@ import './styles/responsive.css'
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    {/* Future flags opt in to the React Router v7 behaviours now, so the
+    {/* `basename` comes from the Vite base, so the app works both at a
+        domain root and under a sub-path such as GitHub Pages' /Trial-web/.
+        Future flags opt in to the React Router v7 behaviours now, so the
         upgrade is a version bump rather than a behavioural change. */}
-    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <BrowserRouter
+      basename={import.meta.env.BASE_URL.replace(/\/$/, '')}
+      future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
+    >
       <App />
     </BrowserRouter>
   </React.StrictMode>,

@@ -52,8 +52,8 @@ export default function Footer() {
               ) : null}
               {!hasPhone() && !hasEmail() && !hasOffice() && (
                 <p className="footer__placeholder">
-                  Contact details are not yet configured. Add them in{' '}
-                  <code>src/config/brand.js</code> and they will appear here.
+                  Our phone, email and office details are being finalised. Until then, the enquiry
+                  form is the fastest way to reach a counsellor.
                 </p>
               )}
             </div>

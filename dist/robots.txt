@@ -1,5 +1,5 @@
-# Meridian Education Advisory
+# Saral Study Solution LLP
 User-agent: *
 Allow: /
 
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://dhruvverm.github.io/Trial-web/sitemap.xml
